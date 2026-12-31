@@ -1,0 +1,58 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title %}{% endblock %}</title>
+
+    <link rel="stylesheet" href="{% static 'portfolio/base.css' %}">
+    <link rel="stylesheet" href="{% static 'portfolio/responsive.css' %}">
+    
+    <!-- PAGE SPECIFIC CSS -->
+    {% block extra_css %}{% endblock %}
+
+</head>
+<body>
+   
+    {% include 'layout/header.html' %}
+
+    
+    {% block section1 %}
+
+    {% endblock %}
+
+    {% block section2 %}
+
+    {% endblock %}
+
+    {% block section3 %}
+
+    {% endblock %}
+
+    {% block section4 %}
+
+    {% endblock %}
+
+    {% block section5 %}
+
+    {% endblock %}
+
+    {% block section6 %}
+
+    {% endblock %}
+
+    {% block section7 %}
+
+    {% endblock %}
+    
+    {% include 'layout/footer.html' %}
+    
+<script src="{% static 'portfolio/base.js' %}"></script>
+
+
+<!-- PAGE SPECIFIC JAVASCRIPT -->
+{% block extra_js %}{% endblock %}
+
+</body>
+</html>

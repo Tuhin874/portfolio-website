@@ -1168,6 +1168,10 @@ span,pre {
         display: block;
     }
 
+    .header {
+        overflow: hidden;
+    }
+
     .navbar {
         position: absolute;
         top: 100%;
@@ -1179,11 +1183,13 @@ span,pre {
         border-bottom-left-radius: 2rem;
         border-left: 2px solid var(--main-color);
         border-bottom: var(--main-color);
-        display: none;
+        /* display: none; */
+        transform: translateX(-100%);
     }
 
     .navbar.active {
-        display: block;
+        /* display: block; */
+        transform: translateX(0%);
     }
 
     .navbar a {

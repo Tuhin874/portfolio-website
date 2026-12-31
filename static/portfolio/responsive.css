@@ -1,0 +1,206 @@
+/* RESPONSIVE STYLES START */
+
+/* @media(max-width:1285px) {
+    html {
+        font-size: 50%;
+    }
+    
+    .services-container {
+        padding-bottom: 7rem;
+        grid-template-columns: repeat(2,1fr);
+        margin: 0 5rem;
+    }
+}
+
+@media(max-width:991px) {
+    header {
+        padding: 2rem 3%;
+    }
+
+    section {
+        padding: 10rem 3% 2rem;
+    }
+
+    .timeline-items::before {
+        left: 7px;
+    }
+
+    .timeline-item:nth-child(odd) {
+        padding-right: 0;
+        text-align: left;
+    }
+
+    .timeline-item:nth-child(odd),
+    .timeline-item:nth-child(even) {
+        padding-left: 37px;
+    }
+
+
+    .timeline-bot {
+        left: 0;
+    }
+
+    .services {
+        padding-bottom: 7rem;
+    }
+
+    .contact form {
+        flex-direction: column;
+    }
+
+    .footer {
+        padding: 2rem 3%;
+    }
+    
+}
+
+@media(max-width:769px) {
+    .radial-bars {
+        flex-direction: column;
+    }
+
+    .radial-bar .text {
+        font-size: 10px;
+    }
+
+    .heading1 {
+        text-underline-offset: 9px;
+        text-decoration-thickness: 3px;
+        margin-bottom: 50px;
+    }
+}
+
+@media(max-width:895px) {
+
+    #Skillsdiv {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .profile-img img {
+        top: 2.1rem;
+        height: 40vh;
+        width: auto;
+    }
+
+    .profile {
+        gap: 0;
+    }
+
+
+    .container2 h2 {
+        margin: 6px;
+    }
+
+
+    #menu-icon {
+        display: block;
+    }
+
+    .header {
+        position: relative;
+    }
+
+    .navbar {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 30%;
+        padding: 1rem 3%;
+        background: rgba(0, 0, 0, 0.8);
+        backdrop-filter: blur(20px);
+        border-bottom-left-radius: 2rem;
+        border-left: 2px solid var(--main-color);
+        border-bottom: var(--main-color);
+        transform:translate3d(95%, 0, 0);
+        transition: transform 0.4s ease;
+    }
+
+    .navbar.active {
+        transform: translate3d(0, 0, 0);
+    }
+
+    .navbar a {
+        display: block;
+        font-size: 2rem;
+        margin: 3rem 0;
+        color: white;
+    }
+
+    .profile {
+        flex-direction: column-reverse;
+        margin: 5rem 4rem;
+    }
+
+    .profile-content h1 {
+        font-size: 8rem;
+        margin-top: 3rem;
+    }
+
+    .profile-content h3 {
+        font-size: 2.6rem;
+    }
+
+    .profile-content p {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .services h2 {
+        margin-bottom: 3rem;
+    }
+
+    .services-container {
+        grid-template-columns: repeat(1,1fr);
+    }
+
+}
+
+
+
+@media(max-width:400px) {
+    .bar {
+        font-size: 10px;
+    }
+}
+@media(max-width:480px) {
+
+
+    .profile-content h1 {
+        font-size: 5rem;
+        font-weight: 700;
+        margin-top: 5.5rem;
+        line-height: 1;
+    }
+
+    .radial-bar .text {
+        width: 35vw;
+        height: auto;
+    }
+
+    .heading1 {
+        font-size: 1rem;
+    }
+
+    .heading {
+        font-size: 6rem;
+    }
+
+    .service-info p {
+        font-size: 1.1rem;
+    }
+
+    .service-info h4 {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+
+    .fillter-buttons .fillter-btn  {
+        font-size: 1.41rem;
+        margin-left: 1rem;
+    }
+
+}
+ */
+
+/* RESPONSIVE STYLES END */

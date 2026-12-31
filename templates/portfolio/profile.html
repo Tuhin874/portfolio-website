@@ -1,0 +1,37 @@
+{% extends 'layout/layout.html' %}
+{% load static %}
+
+
+{% block title %} Portfolio | Profile {% endblock %}
+
+{% block section1 %}
+    <section class="Profile" id="Profile">
+      <div class="Profile-content">
+        <h1>Hi, It's <span>Tuhin</span></h1>
+        <h3 class="text-animation">I'm a <span></span></h3>
+        <p>
+          I’m a skilled web developer specializing in both frontend and backend technologies. I use HTML, CSS, JavaScript,
+          and React to build responsive, user-friendly interfaces. On the backend, I leverage Django and Python,
+          integrating SQL for efficient database management.
+        </p>
+
+        <div class="social-icons">
+          {% include 'partials/socialicons.html' %}
+        </div>
+        
+        <div class="btn-group">
+          <a href="#" class="btn">Hire</a>
+          <a href="#contact" class="btn">Contact</a>
+        </div>
+      </div>
+      <div class="Profile-img">
+        <img src="{% static 'assets\Profile-pic\image.jpg'  %}" alt="profile-img" />
+      </div>
+
+    </section>
+{% endblock %}
+
+<!-- PAGE SPECIFIC JAVASCRIPT -->
+{% block extra_js %}
+
+{% endblock %}
