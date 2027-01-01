@@ -1,10 +1,158 @@
-{% extends layout/layout.html %}
+{% extends 'layout/layout.html' %}
 {% load static %}
 
 
 {% block title %} Portfolio | Projects {% endblock %}
 
-{% block section1 %}
-
+<!-- PAGE SPECIFIC CSS -->
+{% block extra_css %}
 
 {% endblock %}
+
+{% block section2 %}
+
+  <section class="projects" id="projects">
+    <h2 class="heading">Projects</h2>
+    <h4 id="heading2">
+      My Latest
+      <pre> Projects</pre>
+    </h4>
+
+    <div class="container">
+      <div class="fillter-buttons">
+        <button class="fillter-btn" data-filter="all">All</button>
+        <button class="fillter-btn" data-filter=".frontend">Frontend</button>
+        <button class="fillter-btn" data-filter=".backend">Backend</button>
+        <button class="fillter-btn" data-filter=".full-stack">Full Stack</button>
+        <button class="fillter-btn" data-filter=".games">Games</button>
+      </div>
+
+      <div class="portfolio-gallery">
+
+        <!------------------------------------------------ 1ST PROJECT (Ai-Desktop-Assistant) ------------------------------------------------>
+
+        <div class="port-box mix full-stack frontend backend">
+          <div class="port-image">
+            <img src="assets\Projects-pics\ai-siri-desktop-assistant.jpg" alt="" />
+          </div>
+
+
+          <div class="port-content">
+            <h3>Ai-Desktop-Assistant</h3>
+            <p>
+              I am working on an AI desktop assistant project that leverages
+              HTML, CSS, and JavaScript for a seamless and interactive
+              frontend experience. On the backend, I use Python to handle
+              logic, natural language processing, and integration with various
+              APIs. This project aims to create an intelligent assistant that
+              can respond to user commands, automate tasks, and provide useful
+              information.
+            </p>
+            <a href="#"><i class="bx bx-link-external"></i></a>
+          </div>
+        </div>
+
+        <!---------------------------------------------------- 2ND PROJECT (Netflix-clone) ---------------------------------------------------->
+
+        <div class="port-box mix frontend">
+          <div class="port-image">
+            <img src="assets\Projects-pics\Netflix-clone.jpg" alt="" />
+          </div>
+
+          <div class="port-content">
+            <h3>Netflix-clone</h3>
+            <p>
+              For my Netflix-clone project, I developed a dynamic user interface using HTML, CSS, and JavaScript to
+              replicate the core functionalities of the popular streaming platform. The project features a responsive
+              design with custom navigation, a carousel for showcasing movies and TV shows, and a sleek layout to
+              provide
+              a seamless user experience.
+            </p>
+            <a href="#"><i class="bx bx-link-external"></i></a>
+          </div>
+        </div>
+
+        <!----------------------------------------------------- 3RD PROJECT (Tic-Tac-Toe) ----------------------------------------------------->
+
+        <div class="port-box mix frontend games">
+          <div class="port-image">
+            <img src="assets\Projects-pics\tic-tac-toe.png" alt="" />
+          </div>
+
+          <div class="port-content">
+            <h3>Tic-Tac-Toe</h3>
+            <p>
+              In my Tic-Tac-Toe project, I used HTML for the structure, CSS for styling, and JavaScript for the game
+              logic.
+              The game features an interactive grid where two players can take turns to mark X or O, and it checks for a
+              winner or a draw after every move. The simple yet responsive design makes it engaging and easy to play on
+              any
+              device.
+            </p>
+            <a href="#"><i class="bx bx-link-external"></i></a>
+          </div>
+        </div>
+
+
+        <!--------------------------------------------------- 4th PROJECT (Tower-Of-Hanoi) --------------------------------------------------->
+
+        <div class="port-box mix frontend games">
+          <div class="port-image">
+            <img src="assets\Projects-pics\tower-of-hanoi.png" alt="" />
+          </div>
+
+          <div class="port-content">
+            <h3>Tower-Of-Hanoi</h3>
+            <p>
+              I'm currently working on a Tower of Hanoi project using HTML, CSS, and JavaScript. The structure and style
+              have
+              been completed, but the logic to solve the puzzle is still under development. In the future, I plan to
+              implement
+              the full game functionality, allowing users to interact with and solve the puzzle.
+            </p>
+            <a href="#"><i class="bx bx-link-external"></i></a>
+          </div>
+        </div>
+
+
+        <!------------------------------------------------------- 5th PROJECT (NOT SET) ------------------------------------------------------->
+
+        <div class="port-box mix">
+          <div class="port-image">
+            <img src="assets\Projects-pics\nothing.jpeg" alt="" />
+          </div>
+
+          <div class="port-content">
+            <h3></h3>
+            <p></p>
+            <a href="#"><i class="bx bx-link-external"></i></a>
+          </div>
+        </div>
+
+
+        <!------------------------------------------------------- 6th PROJECT (NOT SET) ------------------------------------------------------->
+
+        <div class="port-box mix">
+          <div class="port-image">
+            <img src="assets\Projects-pics\nothing.jpeg" alt="" />
+          </div>
+
+          <div class="port-content">
+            <h3></h3>
+            <p></p>
+            <a href="#"><i class="bx bx-link-external"></i></a>
+          </div>
+        </div>
+
+
+      </div>
+
+
+
+    </div>
+  </section>
+
+{% endblock %}
+
+<!-- PAGE SPECIFIC JAVASCRIPT -->
+{% block extra_js %}{% endblock %}
