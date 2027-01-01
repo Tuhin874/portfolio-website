@@ -2,5 +2,5 @@ from django.shortcuts import render
 from django.http import HttpResponse
 
 
-def home(request):
-    return HttpResponse("Welcome to Tuhin's Portfolio!")
+def profile(request):
+    return render(request, 'portfolio/profile.html')
