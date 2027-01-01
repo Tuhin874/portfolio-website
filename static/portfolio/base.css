@@ -556,7 +556,7 @@ span,pre {
 
 }
 
-.port-content a {
+.port-content a  {
     background: #fff;
     border-radius: 50%;
     display: inline-flex;
@@ -569,8 +569,8 @@ span,pre {
 }
 
 
-.port-content a i {
-    font-size: 1.3rem;
+.port-content a svg {
+    width: 2.5rem;
     color: var(--second-bg-color);
 }
 
